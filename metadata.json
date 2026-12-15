@@ -1,0 +1,6 @@
+{
+  "name": "أذكاري",
+  "description": "تطبيق أذكاري الإسلامي للأذكار اليومية والتسبيح بواجهة زجاجية فاخرة وتجربة روحانية متكاملة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
